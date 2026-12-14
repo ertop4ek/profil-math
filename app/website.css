@@ -110,3 +110,32 @@
   min-width: 0;
   width: 100%;
 }
+
+.home-art svg {
+  cursor: ns-resize;
+  touch-action: pan-x pinch-zoom;
+  user-select: none;
+  background: radial-gradient(#bdceb5 0.8px, transparent 1px) center / 14px 14px;
+}
+.home-art svg .dash { stroke: #985814; stroke-width: 1.6; }
+.home-art svg circle { stroke: #fff; stroke-width: 1.5; fill: #23603c; }
+.home-art input[type=range] {
+  display: block;
+  width: 100%;
+  margin: 4px 0 0;
+  padding: 0;
+  height: 32px;
+  accent-color: #316640;
+  cursor: pointer;
+}
+.home-art input:focus-visible { outline: 3px solid #245781; outline-offset: 3px; }
+@media (max-width: 1000px) {
+  .home-hero .home-art {
+    display: block;
+    width: min(100%, 290px);
+    justify-self: center;
+    margin-top: 20px;
+    transform: none;
+    padding: 14px 20px 8px;
+  }
+}
